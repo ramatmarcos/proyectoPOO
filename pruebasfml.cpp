@@ -1,6 +1,6 @@
 #include <SFML/Graphics.hpp>
 
-/*
+/* Para correr archivo cuando dé error:
 clang++ -std=c++17 pruebasfml.cpp -o pruebasfml \
   -I/opt/homebrew/Cellar/sfml/3.0.2/include \
   -L/opt/homebrew/Cellar/sfml/3.0.2/lib \
